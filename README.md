@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Manon Desclaux, Product Owner, Product Manager, chef de projet informatique. Turning needs into products." width="100%">
+  <img src="assets/banner-light.svg" alt="Manon Desclaux, Product Owner, Product Manager, cheffe de projet informatique. Turning needs into products." width="100%">
 </picture>
 
 <p>
